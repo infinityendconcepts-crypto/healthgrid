@@ -1,0 +1,27 @@
+# Dependencies and virtual environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Build output
+build/
+dist/
+coverage/
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Logs and caches
+*.log
+.cache/
+.pytest_cache/
